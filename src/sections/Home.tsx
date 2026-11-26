@@ -1,6 +1,14 @@
-import { BlackHoleCanvas } from "../blackhole/BlackHoleCanvas";
+import { lazy, Suspense } from "react";
+
 import { Navbar } from "../components/Navbar";
 import { site } from "../data/site";
+
+// Lazy-load the (large) Three.js scene; keep it isolated from UI.
+const BlackHoleCanvas = lazy(() =>
+  import("../blackhole/BlackHoleCanvas").then((m) => ({
+    default: m.BlackHoleCanvas,
+  })),
+);
 
 /**
  * Home / exterior.
@@ -13,7 +21,9 @@ import { site } from "../data/site";
 export function Home() {
   return (
     <section id="home" className="home" aria-label="Home">
-      <BlackHoleCanvas />
+      <Suspense fallback={null}>
+        <BlackHoleCanvas />
+      </Suspense>
 
       <Navbar />
 
