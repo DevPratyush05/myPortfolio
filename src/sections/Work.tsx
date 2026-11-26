@@ -1,23 +1,40 @@
+import { ProjectCard } from "../components/ProjectCard";
 import { SectionHeading } from "../components/SectionHeading";
+import { projects, projectsTodo } from "../data/projects";
 
 /**
- * Singularity / interior — Work.
+ * Singularity / interior — Work gallery.
  *
- * The full work gallery (typed project data + cards, intentional
- * asymmetry, tech tags, real links) arrives in Milestone 4. For now,
- * structure only; no fabricated projects.
+ * Typed project data + cards. Intentional asymmetry; a few substantial
+ * `featured` projects first, then supporting projects. Technology tags
+ * + genuine source/live links. No invented projects.
  */
 export function Work() {
+  // featured (substantial) first, then supporting
+  const ordered = [...projects].sort(
+    (a, b) => Number(b.featured ?? false) - Number(a.featured ?? false),
+  );
+
   return (
     <section id="work" className="interior-section" aria-labelledby="work-title" data-reveal>
       <SectionHeading
         eyebrow="Inside the singularity"
         title="Work"
         id="work-title"
-        description="TODO: substantial projects first, then supporting projects."
+        description="A few substantial projects first, then supporting work."
       />
-      {/* TODO(owner): add genuine projects in src/data/projects.ts. Milestone 4. */}
-      <p className="interior-note">TODO: project gallery (no invented projects).</p>
+
+      {ordered.length === 0 ? (
+        <p className="interior-note">{projectsTodo}</p>
+      ) : (
+        <ul className="project-grid" role="list">
+          {ordered.map((project) => (
+            <li key={project.title} className="project-grid__cell">
+              <ProjectCard project={project} />
+            </li>
+          ))}
+        </ul>
+      )}
     </section>
   );
 }
