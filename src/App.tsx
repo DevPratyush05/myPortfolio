@@ -64,9 +64,6 @@ export default function App() {
       </main>
 
       <BottomDock />
-
-      {/* one-time Home -> interior transition veil (decorative) */}
-      <div id="transition-veil" className="transition-veil" aria-hidden="true" />
     </>
   );
 }

@@ -25,6 +25,26 @@ const MOUSE_LERP = 0.05;
 /** dt clamp (seconds, verbatim from reference) */
 const MAX_DT = 0.033;
 
+function clamp01(v: number): number {
+  return v < 0 ? 0 : v > 1 ? 1 : v;
+}
+
+// ============================================================================
+// Active-scene registry (lets the animation layer drive the SAME scene
+// without reinitializing it; no per-frame React state).
+// ============================================================================
+
+let activeScene: BlackHoleScene | null = null;
+
+/** The currently mounted black-hole scene, if any. */
+export function getActiveBlackHoleScene(): BlackHoleScene | null {
+  return activeScene;
+}
+
+function setActiveBlackHoleScene(scene: BlackHoleScene | null): void {
+  activeScene = scene;
+}
+
 export class BlackHoleScene {
   private readonly container: HTMLElement;
 
@@ -46,6 +66,12 @@ export class BlackHoleScene {
   // Subtle damped mouse parallax
   private readonly targetMouse = { x: 0, y: 0 };
   private readonly currentMouse = { x: 0, y: 0 };
+
+  // ---- Home -> interior event-horizon transition (scroll-driven) ----
+  /** baseline framing captured at init; restored when transition=0 */
+  private baseFrameScale = 0;
+  /** current transition progress 0..1 (not exposed to React) */
+  private transitionProgress = 0;
 
   constructor(container: HTMLElement) {
     this.container = container;
@@ -110,6 +136,10 @@ export class BlackHoleScene {
     postProcessing.outputNode = scenePassColor.add(bloomPass);
     this.postProcessing = postProcessing;
 
+    // Capture baseline framing BEFORE any scroll-driven transition.
+    this.baseFrameScale = this.uniforms.frameScale.value;
+    this.transitionProgress = 0;
+
     // Reduced motion
     this.mediaQuery = window.matchMedia(REDUCED_MOTION_QUERY);
     this.reducedMotion = this.mediaQuery.matches;
@@ -124,6 +154,8 @@ export class BlackHoleScene {
     });
     window.addEventListener("resize", this.handleResize);
 
+    setActiveBlackHoleScene(this);
+
     this.start();
   }
 
@@ -131,6 +163,8 @@ export class BlackHoleScene {
   dispose(): void {
     if (this.disposed) return;
     this.disposed = true;
+
+    if (activeScene === this) setActiveBlackHoleScene(null);
 
     this.stop();
 
@@ -156,6 +190,46 @@ export class BlackHoleScene {
     this.renderer = null;
     canvas?.remove();
     this.uniforms = null;
+  }
+
+  // ------------------------------------------------------------------
+  // Home -> interior event-horizon transition
+  // ------------------------------------------------------------------
+
+  /**
+   * Drive the event-horizon engulfing transition WITHOUT reinitializing
+   * the scene. `progress` is clamped 0..1 (scroll-synchronized,
+   * reversible).
+   *
+   * Mechanism (smallest safe control): scale the EXISTING `frameScale`
+   * uniform toward 0, so the actual black-hole composition — event
+   * horizon + photon ring + accretion disk — progressively expands and
+   * fills the viewport, ending in the shadow region covering it. This
+   * is event-horizon *framing*, not a generic screen-opacity overlay.
+   *
+   * Preserves everything else verbatim: base framing restored at
+   * progress=0; `screenOffset`, `diskRoll`, `blackHoleMass`, camera,
+   * `diskBrightness`, tilt, slow rotation/Keplerian `time`, Doppler,
+   * `mouseOffset`, bloom, pixelRatio, renderer — untouched. No
+   * re-init, no re-render-scheduling changes, no shader rewrite.
+   * No-op under prefers-reduced-motion (handled by caller + restore).
+   */
+  setTransition(progress: number): void {
+    if (this.disposed || !this.uniforms) return;
+    this.transitionProgress = this.reducedMotion ? 0 : clamp01(progress);
+    this.applyTransitionFraming();
+  }
+
+  /** Current transition progress 0..1 (not React state). */
+  getTransition(): number {
+    return this.transitionProgress;
+  }
+
+  private applyTransitionFraming(): void {
+    if (!this.uniforms) return;
+    // zoom toward center: base at p=0, ->0 at p=1 (event horizon fills)
+    const p = this.reducedMotion ? 0 : this.transitionProgress;
+    this.uniforms.frameScale.value = this.baseFrameScale * (1 - p);
   }
 
   // ------------------------------------------------------------------
@@ -237,6 +311,8 @@ export class BlackHoleScene {
 
     renderer.setSize(width, height);
     uniforms.resolution.value.set(width, height);
+    // re-apply scroll-driven framing on top of base after resize
+    this.applyTransitionFraming();
 
     if (this.reducedMotion) {
       this.render();
@@ -252,6 +328,9 @@ export class BlackHoleScene {
       this.currentMouse.x = 0;
       this.currentMouse.y = 0;
       this.uniforms?.mouseOffset.value.set(0, 0);
+      // Restore baseline framing; no scroll-driven growth when reduced.
+      this.transitionProgress = 0;
+      this.applyTransitionFraming();
     }
     this.start();
   };
