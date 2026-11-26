@@ -1,4 +1,6 @@
 import { SectionHeading } from "../components/SectionHeading";
+import { SocialIcon } from "../components/SocialIcon";
+import { socialIconName } from "../utils/socialIconName";
 import { site } from "../data/site";
 
 /**
@@ -31,8 +33,15 @@ export function Contact() {
             .filter((s) => !s.href.startsWith("mailto:"))
             .map((s) => (
               <li key={s.href}>
-                <a href={s.href} rel="noreferrer noopener" target="_blank">
-                  {s.label}
+                <a
+                  href={s.href}
+                  aria-label={s.label}
+                  title={s.label}
+                  rel="noreferrer noopener"
+                  target="_blank"
+                >
+                  <SocialIcon name={socialIconName(s.label, s.href)} />
+                  <span className="sr-only">{s.label}</span>
                 </a>
               </li>
             ))}

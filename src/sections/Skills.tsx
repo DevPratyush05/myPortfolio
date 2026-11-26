@@ -1,4 +1,5 @@
 import { SectionHeading } from "../components/SectionHeading";
+import { TechIcon } from "../components/TechIcon";
 import { skills } from "../data/skills";
 
 /**
@@ -23,7 +24,10 @@ export function Skills() {
             <h3 className="skill-card__name">{category.name}</h3>
             <ul className="skill-card__list">
               {category.skills.map((s) => (
-                <li key={s}>{s}</li>
+                <li key={s} className="skill-item">
+                  <TechIcon name={s} />
+                  <span>{s}</span>
+                </li>
               ))}
             </ul>
           </li>

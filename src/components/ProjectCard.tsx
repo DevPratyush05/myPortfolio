@@ -1,4 +1,5 @@
 import type { Project } from "../data/projects";
+import { TechIcon } from "./TechIcon";
 
 /**
  * Project card.
@@ -24,11 +25,17 @@ export function ProjectCard({ project }: { project: Project }) {
     <article
       className={`project-card${featured ? " project-card--featured" : ""}`}
     >
-      {image ? (
-        <div className="project-card__media">
+      <div className="project-card__media">
+        {image ? (
           <img src={image} alt="" loading="lazy" />
-        </div>
-      ) : null}
+        ) : (
+          /* attractive preview area; placeholder, no fabricated screenshot */
+          <div className="project-card__media-placeholder" aria-hidden="true">
+            <span className="project-card__media-label">Preview</span>
+            {technologies[0] ? <TechIcon name={technologies[0]} size={22} /> : null}
+          </div>
+        )}
+      </div>
 
       <div className="project-card__body">
         <div className="project-card__head">

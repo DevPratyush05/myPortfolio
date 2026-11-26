@@ -1,6 +1,8 @@
 import { lazy, Suspense } from "react";
 
 import { Navbar } from "../components/Navbar";
+import { SocialIcon } from "../components/SocialIcon";
+import { socialIconName } from "../utils/socialIconName";
 import { site } from "../data/site";
 
 // Lazy-load the (large) Three.js scene; keep it isolated from UI.
@@ -57,17 +59,23 @@ export function Home() {
 function SocialLinks() {
   return (
     <ul className="home__social" aria-label="Social links">
-      {site.socials.map((s) => (
-        <li key={s.href}>
-          <a
-            href={s.href}
-            rel={s.href.startsWith("mailto:") ? undefined : "noreferrer noopener"}
-            target={s.href.startsWith("mailto:") ? undefined : "_blank"}
-          >
-            {s.label}
-          </a>
-        </li>
-      ))}
+      {site.socials.map((s) => {
+        const isMail = s.href.startsWith("mailto:");
+        return (
+          <li key={s.href}>
+            <a
+              href={s.href}
+              aria-label={s.label}
+              title={s.label}
+              rel={isMail ? undefined : "noreferrer noopener"}
+              target={isMail ? undefined : "_blank"}
+            >
+              <SocialIcon name={socialIconName(s.label, s.href)} />
+              <span className="sr-only">{s.label}</span>
+            </a>
+          </li>
+        );
+      })}
     </ul>
   );
 }
