@@ -21,7 +21,6 @@ export function Navbar() {
             </a>
           </li>
           <li>
-            {/* TODO(owner): add public/resume.pdf */}
             <a className="navbar__link navbar__link--resume" href={site.resumePath}>
               Resume
             </a>

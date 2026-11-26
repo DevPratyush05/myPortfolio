@@ -720,3 +720,33 @@ html {
   padding: 1rem 1.25rem;
   max-width: 40rem;
 }
+
+/* status badge */
+.home__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.home__status-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.6);
+}
+
+/* about role */
+.about__role {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--color-accent-soft);
+  font-size: 1rem;
+}

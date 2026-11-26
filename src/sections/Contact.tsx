@@ -4,7 +4,9 @@ import { site } from "../data/site";
 /**
  * Singularity / interior — Contact.
  *
- * No invented contact details. Owner-supplied genuine links only.
+ * Genuine, owner-supplied contact details only. No invented details.
+ * (A contact-form endpoint is stored in data but no form is built
+ * here; this task doesn't add unrelated features.)
  */
 export function Contact() {
   return (
@@ -13,28 +15,28 @@ export function Contact() {
         eyebrow="Inside the singularity"
         title="Contact"
         id="contact-title"
-        description="TODO: a true, short contact introduction."
+        description="Reach out — I'm available for freelance."
       />
 
       <div className="contact-actions">
-        {/* TODO(owner): add public/resume.pdf */}
-        <a className="button button--primary" href={site.resumePath}>
+        <a className="button button--primary" href={`mailto:${site.email}`}>
+          Email me
+        </a>
+        <a className="button button--ghost" href={site.resumePath}>
           Resume
         </a>
-        {site.socials.length > 0 ? (
-          <ul className="home__social" aria-label="Contact links">
-            {site.socials.map((s) => (
+
+        <ul className="home__social" aria-label="Contact links">
+          {site.socials
+            .filter((s) => !s.href.startsWith("mailto:"))
+            .map((s) => (
               <li key={s.href}>
                 <a href={s.href} rel="noreferrer noopener" target="_blank">
                   {s.label}
                 </a>
               </li>
             ))}
-          </ul>
-        ) : (
-          /* TODO(owner): add genuine contact/social links; no invented details */
-          <p className="interior-note">TODO: genuine contact details.</p>
-        )}
+        </ul>
       </div>
     </section>
   );

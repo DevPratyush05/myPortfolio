@@ -1,8 +1,11 @@
 import { SectionHeading } from "../components/SectionHeading";
-import { skills, skillsTodo } from "../data/skills";
+import { skills } from "../data/skills";
 
 /**
  * Singularity / interior — Skills.
+ *
+ * Owner-supplied skills organized by category; agent-added extras are
+ * clearly labeled. No fabricated credentials.
  */
 export function Skills() {
   return (
@@ -11,25 +14,21 @@ export function Skills() {
         eyebrow="Inside the singularity"
         title="Skills"
         id="skills-title"
-        description="TODO: a short, true introduction to your skills."
+        description="Tools and technologies I work with."
       />
 
-      {skills.length === 0 ? (
-        <p className="interior-note">{skillsTodo}</p>
-      ) : (
-        <ul className="skill-grid">
-          {skills.map((category) => (
-            <li key={category.name} className="skill-card">
-              <h3 className="skill-card__name">{category.name}</h3>
-              <ul className="skill-card__list">
-                {category.skills.map((s) => (
-                  <li key={s}>{s}</li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
-      )}
+      <ul className="skill-grid">
+        {skills.map((category) => (
+          <li key={category.name} className="skill-card">
+            <h3 className="skill-card__name">{category.name}</h3>
+            <ul className="skill-card__list">
+              {category.skills.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
