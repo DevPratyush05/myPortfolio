@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 
 import { BottomDock } from "./components/BottomDock";
+import { About } from "./sections/About";
 import { Contact } from "./sections/Contact";
 import { Home } from "./sections/Home";
 import { Skills } from "./sections/Skills";
@@ -57,6 +58,9 @@ export default function App() {
           <Work />
           <Contact />
         </div>
+
+        {/* About / separate environment (not inside the singularity) */}
+        <About />
       </main>
 
       <BottomDock />

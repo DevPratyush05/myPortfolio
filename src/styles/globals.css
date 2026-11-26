@@ -635,3 +635,90 @@ html {
   color: var(--color-gold);
   text-decoration: underline;
 }
+
+/* ------------------------------------------------------------------ */
+/* About / separate environment                                        */
+/* ------------------------------------------------------------------ */
+
+.about {
+  position: relative;
+  z-index: 1;
+  scroll-margin-top: 5rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: clamp(4rem, 12vh, 8rem) clamp(1.25rem, 5vw, 3rem);
+  padding-bottom: calc(clamp(4rem, 12vh, 8rem) + var(--dock-height));
+  background-color: var(--color-navy);
+  /* quiet deep-navy/blue cosmic, subtle tonal variation */
+  background-image:
+    radial-gradient(120% 90% at 20% 0%, rgba(60, 90, 160, 0.18), transparent 55%),
+    radial-gradient(100% 80% at 85% 100%, rgba(20, 30, 70, 0.5), transparent 60%),
+    radial-gradient(circle at 70% 25%, rgba(255, 255, 255, 0.02), transparent 40%);
+  border-top: 1px solid var(--color-line);
+}
+
+.about__inner {
+  max-width: 64rem;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(12rem, 22rem) 1fr;
+  gap: clamp(1.5rem, 5vw, 3.5rem);
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about__portrait-wrap {
+  justify-self: center;
+}
+
+.about__portrait {
+  width: 100%;
+  max-width: 22rem;
+  aspect-ratio: 4 / 5;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  overflow: hidden;
+  background: var(--color-navy-soft);
+}
+
+.about__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about__portrait--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-faint);
+  font-size: 0.85rem;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.03), transparent 60%),
+    var(--color-navy-soft);
+}
+
+.about__intro {
+  margin: 0.5rem 0 0.75rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  font-size: 1.05rem;
+  max-width: 40rem;
+}
+
+.about__todo {
+  color: var(--color-text-faint);
+  font-size: 0.95rem;
+  border: 1px dashed var(--color-line);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  max-width: 40rem;
+}
