@@ -1,9 +1,5 @@
 # Portfolio
 
-A personal developer portfolio built around a cinematic black-hole
-experience. See [`AGENTS.md`](./AGENTS.md) for project vision, design
-rules, architecture boundaries, and the milestone plan.
-
 **Experience map**
 
 - **Home / exterior:** outside the black hole — welcome/identity,
@@ -24,19 +20,6 @@ rules, architecture boundaries, and the milestone plan.
 - [Tailwind CSS](https://tailwindcss.com) + CSS variables + custom CSS
 - [Lucide React](https://lucide.dev) — interface icons
 
-## Standalone black-hole reference (read-only)
-
-The owner's final standalone model is preserved untouched at:
-
-```text
-reference/blackhole-standalone/blackhole.html
-```
-
-Treat it as read-only source material. It is for inspection/comparison,
-not automatically a production asset, and is not shipped to production.
-Production integration lives in `src/blackhole/` and preserves shader
-math, uniforms, framing, palette, rotation, pointer parallax, bloom, and
-renderer setup verbatim.
 
 ## Structure
 
@@ -53,12 +36,6 @@ src/
 └── utils/                   # motion helpers
 ```
 
-## Content integrity
-
-Represent the real owner. Never invent achievements, metrics, awards,
-employment, client names, or external links. Use supplied details or
-clearly labeled `TODO`. Do not publish private contact details without
-approval.
 
 ## Commands
 
@@ -69,9 +46,3 @@ npm run preview   # preview production build
 npm run lint      # oxlint
 ```
 
-## Milestones
-
-Built incrementally per `AGENTS.md` §13. Currently: Milestone 0
-(foundation) + Milestone 1 (black-hole integration). Personal content
-(name, biography, projects, links, portrait, resume) is added from
-owner-supplied details or clearly labeled TODOs.
