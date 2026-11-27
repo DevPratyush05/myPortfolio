@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Bazaar e-commerce storefront with product grid">
+  <title>Bazaar — E-commerce platform</title>
+  <defs>
+    <linearGradient id="b-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0a08"/><stop offset="1" stop-color="#070504"/>
+    </linearGradient>
+    <linearGradient id="b-img" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2418"/><stop offset="1" stop-color="#1c130c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#b-bg)"/>
+  <rect x="50" y="50" width="1100" height="700" rx="22" fill="#0a0806" stroke="#2a2018" stroke-width="1.5"/>
+  <rect x="50" y="50" width="1100" height="70" rx="22" fill="#0e0b09"/>
+  <text x="90" y="96" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Bazaar</text>
+  <rect x="470" y="74" width="380" height="26" rx="13" fill="#1a140f" stroke="#2a2018"/>
+  <rect x="990" y="76" width="90" height="22" rx="11" fill="#3a2418"/>
+  <rect x="90" y="155" width="160" height="34" rx="17" fill="#f97316"/>
+  <rect x="270" y="155" width="120" height="34" rx="17" fill="#1a140f" stroke="#2a2018"/>
+  <rect x="410" y="155" width="140" height="34" rx="17" fill="#1a140f" stroke="#2a2018"/>
+  <rect x="570" y="155" width="110" height="34" rx="17" fill="#1a140f" stroke="#2a2018"/>
+  <rect x="90" y="230" width="500" height="40" rx="10" fill="#f97316"/>
+  <text x="340" y="257" fill="#0a0806" font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Shop the collection</text>
+  <rect x="90" y="310" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <circle cx="215" cy="400" r="55" fill="#4a3322"/>
+  <rect x="380" y="310" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <rect x="430" y="355" width="150" height="90" rx="10" fill="#4a3322"/>
+  <rect x="670" y="310" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <rect x="720" y="345" width="150" height="110" rx="12" fill="#4a3322"/>
+  <rect x="90" y="500" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <circle cx="215" cy="590" r="50" fill="#4a3322"/><rect x="200" y="585" width="30" height="60" rx="6" fill="#332217"/>
+  <rect x="380" y="500" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <rect x="430" y="540" width="150" height="100" rx="12" fill="#4a3322"/>
+  <rect x="670" y="500" width="250" height="180" rx="16" fill="url(#b-img)" stroke="#2a2018"/>
+  <circle cx="795" cy="590" r="55" fill="#4a3322"/>
+  <rect x="960" y="310" width="180" height="370" rx="16" fill="#0e0b09" stroke="#2a2018"/>
+  <rect x="985" y="340" width="130" height="12" rx="6" fill="#3a2f24"/><rect x="985" y="370" width="100" height="10" rx="5" fill="#2a2018"/>
+  <rect x="985" y="410" width="130" height="34" rx="9" fill="#f97316"/>
+</svg>

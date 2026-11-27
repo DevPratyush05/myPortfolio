@@ -1,13 +1,3 @@
-/**
- * Black-hole scene owner.
- *
- * Owns the Three.js WebGPU renderer, scene graph, shader material,
- * uniforms, animation loop, resize + pointer handling, bloom
- * post-processing, rendering quality, cleanup, and reduced-motion
- * behavior. Rendering is isolated from React; no per-frame React state.
- *
- * Ported from reference/blackhole-standalone/blackhole.html.
- */
 import * as THREE from "three/webgpu";
 import { pass } from "three/tsl";
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
@@ -266,8 +256,10 @@ export class BlackHoleScene {
     this.lastFrameTime = now;
 
     // Smooth mouse interpolation
-    this.currentMouse.x += (this.targetMouse.x - this.currentMouse.x) * MOUSE_LERP;
-    this.currentMouse.y += (this.targetMouse.y - this.currentMouse.y) * MOUSE_LERP;
+    this.currentMouse.x +=
+      (this.targetMouse.x - this.currentMouse.x) * MOUSE_LERP;
+    this.currentMouse.y +=
+      (this.targetMouse.y - this.currentMouse.y) * MOUSE_LERP;
     uniforms.mouseOffset.value.set(this.currentMouse.x, this.currentMouse.y);
 
     uniforms.time.value += dt;

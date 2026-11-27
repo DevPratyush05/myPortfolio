@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+AGENTS.md
+reference/blackhole-standalone/blackhole.html
+# Reference materials
+reference/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Netlify local files
+.netlify

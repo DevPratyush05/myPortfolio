@@ -1,3 +1,4 @@
+import { ContactForm } from "../components/ContactForm";
 import { SectionHeading } from "../components/SectionHeading";
 import { SocialIcon } from "../components/SocialIcon";
 import { socialIconName } from "../utils/socialIconName";
@@ -5,33 +6,27 @@ import { site } from "../data/site";
 
 /**
  * Singularity / interior — Contact.
- *
- * Genuine, owner-supplied contact details only. No invented details.
- * (A contact-form endpoint is stored in data but no form is built
- * here; this task doesn't add unrelated features.)
  */
 export function Contact() {
   return (
-    <section id="contact" className="interior-section" aria-labelledby="contact-title" data-reveal>
-      <SectionHeading
-        eyebrow="Inside the singularity"
-        title="Contact"
-        id="contact-title"
-        description="Reach out — I'm available for freelance."
-      />
+    <section
+      id="contact"
+      className="interior-section contact"
+      aria-labelledby="contact-title"
+      data-reveal
+    >
+      <div className="contact__grid">
+        {/* Left column */}
+        <div className="contact__intro">
+          <SectionHeading title="Contact" id="contact-title" />
 
-      <div className="contact-actions">
-        <a className="button button--primary" href={`mailto:${site.email}`}>
-          Email me
-        </a>
-        <a className="button button--ghost" href={site.resumePath}>
-          Resume
-        </a>
+          <p className="contact__message">
+            Have a project in mind, or just want to say hello? Send a message
+            and I'll get back to you.
+          </p>
 
-        <ul className="home__social" aria-label="Contact links">
-          {site.socials
-            .filter((s) => !s.href.startsWith("mailto:"))
-            .map((s) => (
+          <ul className="contact-social" aria-label="Contact links">
+            {site.socials.map((s) => (
               <li key={s.href}>
                 <a
                   href={s.href}
@@ -45,7 +40,13 @@ export function Contact() {
                 </a>
               </li>
             ))}
-        </ul>
+          </ul>
+        </div>
+
+        {/* Right column */}
+        <div className="contact__panel">
+          <ContactForm />
+        </div>
       </div>
     </section>
   );

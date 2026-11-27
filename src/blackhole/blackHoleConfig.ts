@@ -1,9 +1,5 @@
 /**
  * Black-hole configuration.
- *
- * Values are copied verbatim from the owner's final standalone model
- * (reference/blackhole-standalone/blackhole.html). Do not redesign,
- * recolor, or simplify without explicit approval.
  */
 export const blackHoleConfig = {
   blackHoleMass: 0.44,

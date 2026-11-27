@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Relay developer utility API client">
+  <title>Relay — Developer utility</title>
+  <defs>
+    <linearGradient id="r-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a10"/><stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#r-bg)"/>
+  <rect x="50" y="50" width="800" height="1100" rx="22" fill="#080a0f" stroke="#1a2336" stroke-width="1.5"/>
+  <rect x="50" y="50" width="800" height="56" rx="22" fill="#0a0d14"/>
+  <circle cx="80" cy="78" r="7" fill="#ff5f57"/><circle cx="100" cy="78" r="7" fill="#febc2e"/><circle cx="120" cy="78" r="7" fill="#28c840"/>
+  <rect x="70" y="130" width="760" height="120" rx="14" fill="#0b0e16" stroke="#1a2336"/>
+  <rect x="90" y="152" width="78" height="76" rx="10" fill="#11203a" stroke="#2a3f6e"/>
+  <text x="129" y="205" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">GET</text>
+  <rect x="185" y="172" width="500" height="36" rx="9" fill="#080a0f" stroke="#1a2336"/>
+  <text x="205" y="197" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="18">api.example.com/v1/users</text>
+  <rect x="700" y="172" width="100" height="36" rx="9" fill="#60a5fa"/>
+  <text x="750" y="197" fill="#08101f" font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Send</text>
+  <rect x="70" y="275" width="760" height="44" rx="10" fill="#0b0e16" stroke="#1a2336"/>
+  <rect x="90" y="286" width="80" height="22" rx="11" fill="#11203a"/><rect x="190" y="286" width="80" height="22" rx="11" fill="#0f1420"/><rect x="290" y="286" width="80" height="22" rx="11" fill="#0f1420"/><rect x="390" y="286" width="80" height="22" rx="11" fill="#0f1420"/>
+  <rect x="70" y="345" width="365" height="420" rx="14" fill="#0a0d14" stroke="#1a2336"/>
+  <text x="95" y="385" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="18">Headers</text>
+  <rect x="95" y="410" width="150" height="14" rx="7" fill="#243252"/><rect x="95" y="440" width="250" height="12" rx="6" fill="#1a2336"/>
+  <rect x="95" y="475" width="120" height="14" rx="7" fill="#243252"/><rect x="95" y="505" width="220" height="12" rx="6" fill="#1a2336"/>
+  <rect x="95" y="540" width="170" height="14" rx="7" fill="#243252"/><rect x="95" y="570" width="240" height="12" rx="6" fill="#1a2336"/>
+  <rect x="95" y="605" width="140" height="14" rx="7" fill="#243252"/><rect x="95" y="635" width="200" height="12" rx="6" fill="#1a2336"/>
+  <rect x="455" y="345" width="375" height="420" rx="14" fill="#0a0d14" stroke="#1a2336"/>
+  <text x="480" y="385" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="18">Body</text>
+  <rect x="480" y="415" width="90" height="12" rx="6" fill="#60a5fa" opacity="0.6"/><rect x="480" y="445" width="240" height="11" rx="5.5" fill="#243252"/>
+  <rect x="480" y="475" width="150" height="12" rx="6" fill="#34d399" opacity="0.6"/><rect x="480" y="505" width="200" height="11" rx="5.5" fill="#243252"/>
+  <rect x="480" y="535" width="110" height="12" rx="6" fill="#60a5fa" opacity="0.6"/><rect x="480" y="565" width="280" height="11" rx="5.5" fill="#243252"/>
+  <rect x="70" y="795" width="760" height="330" rx="14" fill="#0a0d14" stroke="#1a2336"/>
+  <rect x="95" y="825" width="110" height="30" rx="8" fill="#0f2a1a" stroke="#1f5138"/>
+  <text x="150" y="846" fill="#34d399" font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="middle">200 OK</text>
+  <rect x="225" y="832" width="120" height="14" rx="7" fill="#1a2336"/>
+  <rect x="95" y="890" width="120" height="12" rx="6" fill="#60a5fa" opacity="0.6"/><rect x="95" y="920" width="320" height="11" rx="5.5" fill="#243252"/>
+  <rect x="95" y="950" width="150" height="12" rx="6" fill="#60a5fa" opacity="0.6"/><rect x="95" y="980" width="280" height="11" rx="5.5" fill="#243252"/>
+  <rect x="95" y="1010" width="100" height="12" rx="6" fill="#60a5fa" opacity="0.6"/><rect x="95" y="1040" width="240" height="11" rx="5.5" fill="#243252"/>
+</svg>

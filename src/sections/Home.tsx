@@ -14,11 +14,6 @@ const BlackHoleCanvas = lazy(() =>
 
 /**
  * Home / exterior.
- *
- * Visitor begins outside the black hole. Slim top identity/navigation,
- * welcome/identity content, restrained navigation, resume + social
- * links, and the supplied scene. Content sits above the canvas and
- * remains readable. No fabricated content.
  */
 export function Home() {
   return (

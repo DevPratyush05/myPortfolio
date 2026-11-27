@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Commons social community feed">
+  <title>Commons — Social community platform</title>
+  <defs>
+    <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06100e"/><stop offset="1" stop-color="#050707"/>
+    </linearGradient>
+    <linearGradient id="c-cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f3d3a"/><stop offset="1" stop-color="#0a2624"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#c-bg)"/>
+  <rect x="60" y="60" width="680" height="880" rx="32" fill="#080e0d" stroke="#16302c" stroke-width="2"/>
+  <rect x="60" y="60" width="680" height="200" rx="32" fill="url(#c-cover)"/>
+  <rect x="60" y="200" width="680" height="60" fill="#080e0d"/>
+  <circle cx="150" cy="230" r="58" fill="#0d1f1c" stroke="#16302c" stroke-width="4"/>
+  <circle cx="150" cy="215" r="22" fill="#2dd4bf"/><path d="M110 270 q40 -32 80 0 v18 h-80 z" fill="#2dd4bf" opacity="0.7"/>
+  <text x="235" y="250" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="30" font-weight="600">Maya Rivera</text>
+  <text x="235" y="282" fill="#5eead4" font-family="system-ui, sans-serif" font-size="20">@maya · community builder</text>
+  <rect x="90" y="330" width="620" height="170" rx="18" fill="#0b1513" stroke="#16302c"/>
+  <rect x="115" y="355" width="180" height="13" rx="6.5" fill="#2a4a44"/><rect x="115" y="385" width="450" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="410" width="500" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="445" width="120" height="24" rx="12" fill="#0f3d3a"/>
+  <rect x="90" y="525" width="620" height="200" rx="18" fill="#0b1513" stroke="#16302c"/>
+  <rect x="115" y="550" width="200" height="13" rx="6.5" fill="#2a4a44"/><rect x="115" y="580" width="480" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="605" width="420" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="645" width="160" height="160" rx="14" fill="#0f3d3a"/><rect x="290" y="645" width="160" height="160" rx="14" fill="#0f3d3a" opacity="0.7"/>
+  <rect x="90" y="750" width="620" height="170" rx="18" fill="#0b1513" stroke="#16302c"/>
+  <rect x="115" y="775" width="170" height="13" rx="6.5" fill="#2a4a44"/><rect x="115" y="805" width="460" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="835" width="90" height="11" rx="5.5" fill="#1c342f"/><rect x="115" y="875" width="110" height="24" rx="12" fill="#0f3d3a"/><rect x="245" y="875" width="110" height="24" rx="12" fill="#0f3d3a"/>
+</svg>

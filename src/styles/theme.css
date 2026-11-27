@@ -1,9 +1,5 @@
 /*
  * Theme tokens.
- *
- * The black-hole scene itself is preserved verbatim from the owner's
- * standalone reference; these variables are app-level UI chrome only and
- * never recolor the scene.
  */
 :root {
   /* Surfaces */

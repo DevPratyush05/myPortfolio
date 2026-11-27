@@ -1,7 +1,5 @@
 /**
  * Deliberate fallback when the black-hole renderer cannot initialize.
- * Never leaves a blank page; preserves the dark void aesthetic without
- * replacing the scene with a fake image.
  */
 export function BlackHoleFallback() {
   return (

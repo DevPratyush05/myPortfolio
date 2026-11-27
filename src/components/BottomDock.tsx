@@ -1,19 +1,5 @@
-import {
-  Briefcase,
-  Home as HomeIcon,
-  Layers,
-  Mail,
-  User,
-} from "lucide-react";
+import { Briefcase, Home as HomeIcon, Layers, Mail, User } from "lucide-react";
 
-/**
- * Fixed bottom dock — primary navigation.
- *
- * Home, Skills, Work, Contact, About. One navigation system (no
- * competing duplicates). Direct section navigation works by mouse +
- * keyboard; graceful anchor jumps; scroll-margin keeps targets clear
- * of the dock. `aria-label`, accessible names, visible focus.
- */
 const ITEMS = [
   { id: "home", label: "Home", href: "#home", Icon: HomeIcon },
   { id: "skills", label: "Skills", href: "#skills", Icon: Layers },

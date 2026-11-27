@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Atlas modern web app with hero and feature cards">
+  <title>Atlas — Modern web application</title>
+  <defs>
+    <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a10"/><stop offset="1" stop-color="#050609"/>
+    </linearGradient>
+    <radialGradient id="a-glow" cx="0.5" cy="0.25" r="0.7">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#a-bg)"/>
+  <rect width="1200" height="800" fill="url(#a-glow)"/>
+  <rect x="50" y="50" width="1100" height="700" rx="22" fill="#080b11" stroke="#16243a" stroke-width="1.5"/>
+  <rect x="50" y="50" width="1100" height="64" rx="22" fill="#0a0e16"/>
+  <text x="90" y="92" fill="#e0f2fe" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Atlas</text>
+  <rect x="980" y="76" width="110" height="32" rx="10" fill="#0ea5e9"/>
+  <text x="1035" y="98" fill="#04121f" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="middle">Get started</text>
+  <rect x="690" y="76" width="90" height="32" rx="10" fill="#10202f"/>
+  <rect x="90" y="190" width="120" height="30" rx="15" fill="#0c2133" stroke="#1d4e6e"/>
+  <text x="150" y="211" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">New</text>
+  <rect x="90" y="245" width="520" height="56" rx="10" fill="#e0f2fe"/>
+  <rect x="90" y="315" width="520" height="56" rx="10" fill="#1e2f44"/>
+  <rect x="90" y="390" width="150" height="26" rx="10" fill="#e0f2fe"/>
+  <rect x="90" y="440" width="480" height="14" rx="7" fill="#22344a"/><rect x="90" y="470" width="420" height="12" rx="6" fill="#1a2938"/>
+  <rect x="90" y="515" width="150" height="46" rx="12" fill="#0ea5e9"/>
+  <rect x="255" y="515" width="150" height="46" rx="12" fill="#10202f" stroke="#1d4e6e"/>
+  <rect x="700" y="190" width="380" height="460" rx="18" fill="#0a0e16" stroke="#16243a"/>
+  <circle cx="890" cy="330" r="90" fill="#0c2133" stroke="#1d4e6e" stroke-width="3"/>
+  <path d="M890 330 m-55 0 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="120 220"/>
+  <rect x="730" y="470" width="320" height="14" rx="7" fill="#1d4e6e"/><rect x="730" y="500" width="240" height="12" rx="6" fill="#16243a"/><rect x="730" y="545" width="320" height="40" rx="10" fill="#0ea5e9"/>
+  <rect x="90" y="620" width="320" height="95" rx="14" fill="#0a0e16" stroke="#16243a"/>
+  <rect x="110" y="645" width="140" height="13" rx="6.5" fill="#1d4e6e"/><rect x="110" y="672" width="200" height="11" rx="5.5" fill="#16243a"/>
+  <rect x="440" y="620" width="320" height="95" rx="14" fill="#0a0e16" stroke="#16243a"/>
+  <rect x="460" y="645" width="140" height="13" rx="6.5" fill="#1d4e6e"/><rect x="460" y="672" width="200" height="11" rx="5.5" fill="#16243a"/>
+  <rect x="790" y="620" width="290" height="95" rx="14" fill="#0a0e16" stroke="#16243a"/>
+  <rect x="810" y="645" width="140" height="13" rx="6.5" fill="#1d4e6e"/><rect x="810" y="672" width="180" height="11" rx="5.5" fill="#16243a"/>
+</svg>
